@@ -24,7 +24,7 @@ The examples start simple. Each one adds a new part of the language.
 graph(ATT.Roll, ATT.DesRoll, ATT.DesRoll - ATT.Roll:2);
 ```
 
-<img width="1916" height="937" alt="image" src="https://github.com/user-attachments/assets/a0465b3e-3f2b-4843-b00a-3a424e9a3e3b" />
+<img alt="image" src="https://github.com/user-attachments/assets/a0465b3e-3f2b-4843-b00a-3a424e9a3e3b" />
 
 **How long was the aircraft armed and ****how much of that was in each automatic mode?**
 
@@ -38,7 +38,7 @@ write(
 );
 ```
 
-<img width="461" height="55" alt="image" src="https://github.com/user-attachments/assets/70a1e079-ac1c-483f-a2fa-31bd994c74de" />
+<img alt="image" src="https://github.com/user-attachments/assets/70a1e079-ac1c-483f-a2fa-31bd994c74de" />
 
 **Each time the aircraft was in AUTO: when did it start, how long did it last, and how high did it go?**
 
@@ -57,7 +57,7 @@ write(
 );
 ```
 
-<img width="460" height="308" alt="image" src="https://github.com/user-attachments/assets/401c192a-5e09-41e4-85ad-9a84fa475c58" />
+<img alt="image" src="https://github.com/user-attachments/assets/401c192a-5e09-41e4-85ad-9a84fa475c58" />
 
 **Flag every moment the bank angle went past 45 degrees while armed, and tell me the worst case.**
 
@@ -75,7 +75,7 @@ Steep_Bank {
 }
 ```
 
-<img width="1914" height="933" alt="image" src="https://github.com/user-attachments/assets/0590a2d9-8da2-40a8-a3d4-3b58bfd42b96" />
+<img alt="image" src="https://github.com/user-attachments/assets/0590a2d9-8da2-40a8-a3d4-3b58bfd42b96" />
 
 **This log has many take-offs. Find each flight (airborne for 3 s or more, short drops joined), count them, and give one line for each.**
 
@@ -102,7 +102,7 @@ Flights {
 }
 ```
 
-<img width="1916" height="930" alt="image" src="https://github.com/user-attachments/assets/8f6b49df-1ce7-477d-9d62-852152ecbb1c" />
+<img alt="image" src="https://github.com/user-attachments/assets/8f6b49df-1ce7-477d-9d62-852152ecbb1c" />
 
 **For each take-off, how long was the ground roll? For each landing, how far from the land point did it touch down, and how long was the rollout?**
 
@@ -133,7 +133,7 @@ Take_Off_And_Landing {
 }
 ```
 
-<img width="1915" height="939" alt="image" src="https://github.com/user-attachments/assets/221e6b75-4932-4448-b4e4-ff72d6d385a5" />
+<img alt="image" src="https://github.com/user-attachments/assets/221e6b75-4932-4448-b4e4-ff72d6d385a5" />
 
 **Show me every message from the autopilot that mentions GPS or EKF.**
 
@@ -148,7 +148,7 @@ GPS_And_EKF_Messages {
 }
 ```
 
-<img width="1897" height="940" alt="image" src="https://github.com/user-attachments/assets/5340138f-152f-4f88-97cd-3508dc8c1c7a" />
+<img alt="image" src="https://github.com/user-attachments/assets/5340138f-152f-4f88-97cd-3508dc8c1c7a" />
 
 **Which parameters were changed while the aircraft was armed, from what value, to what value?**
 
@@ -169,7 +169,7 @@ Parameter_Changes {
 }
 ```
 
-<img width="1901" height="938" alt="image" src="https://github.com/user-attachments/assets/d6511a76-187d-4dba-902f-d7fc26284e63" />
+<img alt="image" src="https://github.com/user-attachments/assets/d6511a76-187d-4dba-902f-d7fc26284e63" />
 
 **What was SID\_AXIS at the start and at the end of the log, and how many times was it changed?**
 
@@ -181,7 +181,7 @@ write(
     length(PARM.Value[PARM.Name == "SID_AXIS"]) - 1
 );
 ```
-<img width="383" height="38" alt="image" src="https://github.com/user-attachments/assets/64fbe9c3-974b-46d5-a10f-e419758ff82f" />
+<img alt="image" src="https://github.com/user-attachments/assets/64fbe9c3-974b-46d5-a10f-e419758ff82f" />
 
 **Is the vibration a problem? Tell me in one line, and show the detail only when there is a problem.**
 
@@ -213,7 +213,7 @@ Vibration {
 }
 ```
 
-<img width="1915" height="944" alt="image" src="https://github.com/user-attachments/assets/0041c9d1-4812-4a3b-b8e4-10531f1380b1" />
+<img alt="image" src="https://github.com/user-attachments/assets/0041c9d1-4812-4a3b-b8e4-10531f1380b1" />
 
 **Draw a band at 4 standard deviations around the roll error, calculated from this flight only, and flag each moment outside it.**
 
@@ -240,7 +240,7 @@ Roll_Error_Band {
 }
 ```
 
-<img width="1916" height="931" alt="image" src="https://github.com/user-attachments/assets/72eaf157-8249-4a3a-aa7b-9b1c3efb2a24" />
+<img alt="image" src="https://github.com/user-attachments/assets/72eaf157-8249-4a3a-aa7b-9b1c3efb2a24" />
 
 **Show three orders of one signal - altitude, climb rate and vertical acceleration - and how well the climb rate follows the TECS demand.**
 
@@ -263,7 +263,7 @@ Climb {
 }
 ```
 
-<img width="1910" height="928" alt="image" src="https://github.com/user-attachments/assets/ade7988e-8068-48dd-bd9d-20a0d5544647" />
+<img alt="image" src="https://github.com/user-attachments/assets/ade7988e-8068-48dd-bd9d-20a0d5544647" />
 
 **Do the two IMUs agree, and was IMU 0 still warming up in the first 10 minutes?**
 
@@ -291,7 +291,7 @@ IMU_Check {
 }
 ```
 
-<img width="1916" height="933" alt="image" src="https://github.com/user-attachments/assets/47025d9b-a3b7-4cec-861f-a48269399c8b" />
+<img alt="image" src="https://github.com/user-attachments/assets/47025d9b-a3b7-4cec-861f-a48269399c8b" />
 
 **Which flights had weak GPS, and how weak was it?**
 
@@ -320,7 +320,7 @@ Weak_GPS {
 }
 ```
 
-<img width="1915" height="932" alt="image" src="https://github.com/user-attachments/assets/bc7c51fe-213b-4e14-b285-0b746cb2e667" />
+<img alt="image" src="https://github.com/user-attachments/assets/bc7c51fe-213b-4e14-b285-0b746cb2e667" />
 
 **Give me a dashboard: attitude across the top, and power and vibration side by side under it.**
 
@@ -345,7 +345,7 @@ Systems {
 }
 ```
 
-<img width="1916" height="970" alt="image" src="https://github.com/user-attachments/assets/38fbc3a3-c90b-4482-ae68-4fec2bea216a" />
+<img alt="image" src="https://github.com/user-attachments/assets/38fbc3a3-c90b-4482-ae68-4fec2bea216a" />
 
 **Keep my flight phases and limits in one file, and use them in each report.**
 
@@ -381,7 +381,7 @@ Cruise_Power {
 }
 ```
 
-<img width="1913" height="935" alt="image" src="https://github.com/user-attachments/assets/ef42ca80-363c-4a1a-bfa8-9d2c3aba6fc6" />
+<img alt="image" src="https://github.com/user-attachments/assets/ef42ca80-363c-4a1a-bfa8-9d2c3aba6fc6" />
 
 **Give me one verdict for the whole flight.**
 
@@ -423,7 +423,7 @@ Verdict {
 }
 ```
 
-<img width="514" height="270" alt="image" src="https://github.com/user-attachments/assets/a2f8b6ce-61b3-46d2-b36c-1fa499152a7c" />
+<img alt="image" src="https://github.com/user-attachments/assets/a2f8b6ce-61b3-46d2-b36c-1fa499152a7c" />
 
 The sections after this one tell you how each part of these scripts works.
 
@@ -1064,7 +1064,7 @@ Tracking {
 }
 ```
 
-<img width="1024" height="501" alt="image" src="https://github.com/user-attachments/assets/c0e46098-745f-47b3-933f-3fd6958b5389" />
+<img alt="image" src="https://github.com/user-attachments/assets/c0e46098-745f-47b3-933f-3fd6958b5389" />
 
 The graph shows the roll, the commanded roll, and a smooth error curve on axis 2. All three curves use only the time in AUTO. The flag tells you which flights had a large error. Five lines replace a manual procedure that you would do again for each flight.
 
@@ -1087,7 +1087,7 @@ Speed {
 }
 ```
 
-<img width="1024" height="501" alt="image" src="https://github.com/user-attachments/assets/b99dbf0c-6cf8-4ac5-8844-aa54e3393003" />
+<img alt="image" src="https://github.com/user-attachments/assets/b99dbf0c-6cf8-4ac5-8844-aa54e3393003" />
 
 `GPS` and `ARSP` have different sample rates. FLV aligns them, and thus you can subtract one from the other. The `if` line removes the time on the ground and the time at low speed.
 
@@ -1110,7 +1110,7 @@ Sag {
 }
 ```
 
-<img width="1024" height="501" alt="image" src="https://github.com/user-attachments/assets/252e8fb4-98fc-4060-97ff-228009e782fd" />
+<img alt="image" src="https://github.com/user-attachments/assets/252e8fb4-98fc-4060-97ff-228009e782fd" />
 
 The second curve shows the voltage only while the current is high. The flag ignores low voltage on the ground, where it is not important.
 
@@ -1132,7 +1132,7 @@ Vibration {
 }
 ```
 
-<img width="1024" height="501" alt="image" src="https://github.com/user-attachments/assets/daa0b187-d161-43bb-83f4-ec5991722bb7" />
+<img alt="image" src="https://github.com/user-attachments/assets/daa0b187-d161-43bb-83f4-ec5991722bb7" />
 
 The script examines the largest vibration of each flight and then makes a decision. A flight with a problem gets three curves and a flag. A flight with no problem gets one simple curve.
 
@@ -1146,7 +1146,7 @@ Bad_GPS {
 }
 ```
 
-<img width="1024" height="130" alt="image" src="https://github.com/user-attachments/assets/a743c715-8d58-401f-b2ed-332f53a678c8" />
+<img alt="image" src="https://github.com/user-attachments/assets/a743c715-8d58-401f-b2ed-332f53a678c8" />
 
 The table shows the full GPS records, but only for the moments when the GPS was bad during flight. You do not search through thousands of rows.
 
@@ -1165,7 +1165,7 @@ Climb {
 }
 ```
 
-<img width="1024" height="501" alt="image" src="https://github.com/user-attachments/assets/a6cee308-2e6a-43f3-8980-39518548a83e" />
+<img alt="image" src="https://github.com/user-attachments/assets/a6cee308-2e6a-43f3-8980-39518548a83e" />
 
 `rate` changes altitude into climb rate. `rolling_mean` removes the noise. The log does not contain a climb rate field, but the script makes one.
 
@@ -1233,7 +1233,7 @@ if (in_flight) {
 }
 ```
 
-<img width="1024" height="517" alt="image" src="https://github.com/user-attachments/assets/c3082c4d-b141-4156-9d12-1d7532f77e9b" />
+<img alt="image" src="https://github.com/user-attachments/assets/c3082c4d-b141-4156-9d12-1d7532f77e9b" />
 
 This script gives you these results for each flight that you open:
 
